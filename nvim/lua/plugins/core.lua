@@ -4,7 +4,7 @@ return {
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "PaperColor",
+      colorscheme = "jb",
 
       news = {
         -- When enabled, NEWS.md will be shown when changed.

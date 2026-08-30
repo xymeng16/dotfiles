@@ -30,6 +30,7 @@ if status is-interactive
             fish_add_path ~/Library/Android/sdk/platform-tools
             set -x ANDROID_SDK_ROOT ~/Library/Android/sdk/
             set -x ANDROID_NDK_ROOT ~/Library/Android/sdk/ndk/r29/
+            set -x TART_HOME /Volumes/echox-ci/
     end
 
     # config node
@@ -128,3 +129,5 @@ source ~/.orbstack/shell/init2.fish 2>/dev/null || :
 
 
 set -gx MUSEAI_API_KEY 373486ef-5f01-438f-acaa-4b51a0e2ca95
+export PATH="/Users/xiangyi/.cmake-deps/cmake/mac/aarch64/bin:$PATH" # Added by JetBrains IDE
+export PATH="/Users/xiangyi/.cmake-deps/ninja/mac/aarch64:$PATH" # Added by JetBrains IDE

@@ -4,7 +4,7 @@ return {
   priority = 1000,
   opts = {
     lualine_bold = true,
-    style = "day",
+    style = "night",
     styles = {
       comments = { italic = true },
       keywords = { italic = true, bold = true },
