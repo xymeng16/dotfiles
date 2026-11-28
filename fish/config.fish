@@ -1,7 +1,9 @@
 if status is-interactive
     # Commands to run in interactive sessions can go here 
     # fish_config theme choose tokyonight_day
-    fish_config theme choose tokyonight
+    if test -f "$__fish_config_dir/themes/tokyonight.theme"
+        fish_config theme choose tokyonight
+    end
     # detect OS type
     set OS (uname)
     switch $OS
@@ -58,7 +60,9 @@ if status is-interactive
 
     #oh-my-posh init fish --config "~/.config/fish/omp/1_shell.omp.json" | source
     set -gx STARSHIP_CONFIG "~/.config/starship/starship.toml"
-    starship init fish | source
+    if command -q starship
+        starship init fish | source
+    end
 
     set -x SHELL (which fish)
     keychain --eval --quiet -Q id_rsa | source
